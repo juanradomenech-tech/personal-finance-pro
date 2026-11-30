@@ -1,0 +1,14 @@
+{
+  "name": "Personal Memory PRO",
+  "short_name": "PMP",
+  "start_url": "/pmp/",
+  "scope": "/pmp/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "es",
+  "icons": [
+    { "src": "/pmp/favicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/pmp/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
