@@ -1,6 +1,6 @@
 {
-  "name": "Personal Memory PRO",
-  "short_name": "PMP",
+  "name": "Personal Memory",
+  "short_name": "Memory",
   "start_url": "/pmp/",
   "scope": "/pmp/",
   "display": "standalone",
