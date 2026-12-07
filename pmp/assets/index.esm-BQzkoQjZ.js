@@ -1,4 +1,4 @@
-import{a as me,c as Ee,g as Oe,F as ye,L as Re,M as C,t as Ie,_ as _e,C as Te,r as K,d as Se}from"./index.esm-CZ4QETyw.js";var W="@firebase/ai",U="3.1.0";/**
+import{a as me,c as Ee,g as Oe,L as ye,F as Re,M as C,t as Ie,_ as _e,C as Te,r as K,d as Se}from"./index.esm-CZ4QETyw.js";var W="@firebase/ai",U="3.1.0";/**
  * @license
  * Copyright 2024 Google LLC
  *
@@ -28,7 +28,7 @@ import{a as me,c as Ee,g as Oe,F as ye,L as Re,M as C,t as Ie,_ as _e,C as Te,r 
  * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
  * See the License for the specific language governing permissions and
  * limitations under the License.
- */class u extends ye{constructor(e,n,s){const o=N,i=`${o}/${e}`,a=`${o}: ${n} (${i})`;super(e,a),this.code=e,this.customErrorData=s,Error.captureStackTrace&&Error.captureStackTrace(this,u),Object.setPrototypeOf(this,u.prototype),this.toString=()=>a}}/**
+ */class u extends Re{constructor(e,n,s){const o=N,i=`${o}/${e}`,a=`${o}: ${n} (${i})`;super(e,a),this.code=e,this.customErrorData=s,Error.captureStackTrace&&Error.captureStackTrace(this,u),Object.setPrototypeOf(this,u.prototype),this.toString=()=>a}}/**
  * @license
  * Copyright 2024 Google LLC
  *
@@ -133,7 +133,7 @@ import{a as me,c as Ee,g as Oe,F as ye,L as Re,M as C,t as Ie,_ as _e,C as Te,r 
  * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
  * See the License for the specific language governing permissions and
  * limitations under the License.
- */const h=new Re("@firebase/ai");var _;(function(t){t.UNAVAILABLE="unavailable",t.DOWNLOADABLE="downloadable",t.DOWNLOADING="downloading",t.AVAILABLE="available"})(_||(_={}));/**
+ */const h=new ye("@firebase/ai");var _;(function(t){t.UNAVAILABLE="unavailable",t.DOWNLOADABLE="downloadable",t.DOWNLOADING="downloading",t.AVAILABLE="available"})(_||(_={}));/**
  * @license
  * Copyright 2025 Google LLC
  *
