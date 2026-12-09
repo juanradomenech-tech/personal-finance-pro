@@ -1,0 +1,14 @@
+{
+  "name": "Personal Health",
+  "short_name": "P. Health",
+  "start_url": "/ph/",
+  "scope": "/ph/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "es",
+  "icons": [
+    { "src": "/ph/favicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/ph/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
